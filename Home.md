@@ -1,9 +1,9 @@
-
-Escrevendo para, no  e com o computador  
-Luís Carlos Silva Eiras 
+## Escrevendo para, no  e com o computador 
  
-Cambuí, ACLAC, 15/07/17  
-Escrevendo para o computador 
+## Luís Carlos Silva Eiras 
+ 
+ 
+##Escrevendo para o computador 
  
  
 Ada Augusta King, Lady Lovelace 
