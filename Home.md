@@ -47,8 +47,6 @@ para achar textos no CERN:
 ● textos existiam, mas tinha que se consultar listagens 
 ● textos não podiam ser lidos em determinados computadores  
  
-
- 
 1990, Tim Berners-Lee e a World Wide Web  
 Inventa 3 coisas: 
  
@@ -63,8 +61,9 @@ Inventa 3 coisas:
  
 Em junho de 2017: 
  
-● 1.766.926.408 sites ●       6.522.692 provedores  
-Escrevendo no computador 
+● 1.766.926.408 sites 
+●       6.522.692 provedores  
+
  
 ### Escrevendo com o computador 
  
@@ -73,14 +72,6 @@ Escrevendo no computador
 Escrevendo com o computador 
 
 O texto sempre atualizado.  
-Escrevendo com o computador 
- 
-Fim. 
- 
- 
- 
- 
- 
- 
- 
-                                                    Todas as linguagens e aplicativos citados são gratuitos.                   
+
+
+Todas as linguagens e aplicativos citados são gratuitos.                   
