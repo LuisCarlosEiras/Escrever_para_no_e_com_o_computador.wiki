@@ -6,7 +6,7 @@
 
 Escrever para o computador é tão antigo, que começou 101 anos antes que a primeira máquina moderna fosse criada em 1943, em Bletchley Park, em Londres. Em 1842, Ada Augusta King (1815-1852), Lady Lovelace, inventou a programação de computadores ao escrever como a fórmula de Bernoulli poderia ser executada dentro da máquina de Babbage, 
                
-Filha do poeta Lord Byron 
+>Filha do poeta Lord Byron 
 Matemática. 
 Inventou a programação.  
 
