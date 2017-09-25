@@ -13,9 +13,9 @@ Inventou a programação.
 1842 (101 anos antes  do Colossus):  
 O problema de Ada: colocar a: 
 Ada inventou então:      
-- Sub-rotina 
-- Loops 
-- Salto condicional utilizadas na maioria das linguagens.  
+ - Sub-rotina 
+ - Loops 
+ - Salto condicional utilizadas na maioria das linguagens.  
 
  
 1945:  Alan Turing e o autocode 
