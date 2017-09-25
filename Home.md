@@ -66,7 +66,7 @@ Em junho de 2017:
  
 ### Escrevendo com o computador 
  
-1984, Donald E. Knuth 
+  1984, Donald E. Knuth 
  
 Escrevendo com o computador 
 
